@@ -8,7 +8,7 @@
     "test": "node dist/index.js"
   },
   "keywords": ["australia","phone","formatter"],
-  "author": "",
+  "author": "Aymen Tariq",
   "license": "MIT",
   "types": "dist/index.d.js"
 }
