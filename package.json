@@ -1,0 +1,14 @@
+{
+  "name": "aus-number-formatter",
+  "version": "1.0.0",
+  "description": "Format and Validate Australian Phone Numbers",
+  "main": "dist/index.js",
+  "scripts": {
+    "build":"tsc",
+    "test": "node dist/index.js"
+  },
+  "keywords": ["australia","phone","formatter"],
+  "author": "",
+  "license": "MIT",
+  "types": "dist/index.d.js"
+}
